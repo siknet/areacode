@@ -1,0 +1,10 @@
+body { width: 350px; font-family: sans-serif; padding: 10px; margin: 0; }
+.container { display: flex; flex-direction: column; gap: 10px; }
+input[type="text"] { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+.options { font-size: 12px; color: #666; }
+#resultArea { max-height: 400px; overflow-y: auto; border-top: 1px solid #eee; padding-top: 10px; }
+.card { background: #f9f9f9; padding: 8px; margin-bottom: 8px; border-radius: 4px; font-size: 13px; border-left: 4px solid #007bff; }
+.history-item { color: #888; font-size: 12px; margin-top: 4px; border-top: 1px dashed #ddd; padding-top: 4px; }
+.error { color: red; font-size: 12px; }
+.success { color: green; font-weight: bold; }
+.meta { font-size: 12px; color: #555; background: #eee; padding: 2px 5px; border-radius: 3px; }

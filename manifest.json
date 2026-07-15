@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "中国行政区划与身份证查询",
+  "version": "1.0",
+  "description": "支持身份证合法性校验、15位转18位、历史区划反查",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}

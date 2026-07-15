@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h3>行政区划/身份证查询</h3>
+    <input type="text" id="searchInput" placeholder="输入身份证号或地名关键字...">
+
+    <div class="options">
+      <label>
+        <input type="checkbox" id="historyCheck" checked> 显示历史记录
+      </label>
+    </div>
+
+    <div id="recentArea" class="card" style="display:none;"></div>
+    <div id="resultArea"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
